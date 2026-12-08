@@ -94,9 +94,9 @@
     "channel": "candidate"
   },
   "5.1": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1247285",
-    "bundle_version": "v5.1.0.rhel9-40",
-    "channel": "nightly"
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1258807",
+    "bundle_version": "v5.1.0.rhel9-57",
+    "channel": "candidate"
   },
   "5.2": {
     "index_image": "brew.registry.redhat.io/rh-osbs/iib:1247284",
