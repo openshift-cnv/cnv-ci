@@ -7,7 +7,9 @@ SCRIPT_DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" >/dev/null 2>&1 && pwd )"
 export TOTAL=0
 export FAILURES=0
 export TESTCASES="[]"
-unset CNV_SUBSCRIPTION_CHANNEL
+if [[ -n "${CNV_CHANNEL:-}" && -z "${CNV_SUBSCRIPTION_CHANNEL:-}" ]]; then
+    CNV_SUBSCRIPTION_CHANNEL="${CNV_CHANNEL}"
+fi
 
 function install_yq_if_not_exists() {
     # Install yq manually if not found in image
