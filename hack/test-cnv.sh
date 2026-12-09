@@ -15,10 +15,10 @@ fi
 KUBEVIRT_TAG=$(oc image info -a /tmp/authfile.new ${VIRT_OPERATOR_IMAGE} -o json --filter-by-os=linux/amd64 | jq '.config.config.Labels["upstream-version"]')
 KUBEVIRT_RELEASE=v$(echo ${KUBEVIRT_TAG} | awk -F '-' '{print $1}' | tr -d '"')
 if [[ ${KUBEVIRT_TAG} == *"rc"* ]] || [[ ${KUBEVIRT_TAG} == *"alpha"* ]] || [[ ${KUBEVIRT_TAG} == *"beta"* ]]; then
-  KUBEVIRT_TESTS_URL=https://github.com/kubevirt/kubevirt/releases/download/${KUBEVIRT_RELEASE}/tests.test
-  if ! curl --output /dev/null --silent --head --fail "${KUBEVIRT_TESTS_URL}"; then
-    # First checking if the official release exists (without "rc", "alpha" or "beta"). If not - use the release candidate version.
-    KUBEVIRT_RELEASE=v$(echo ${KUBEVIRT_TAG} | awk -F '-' '{print $1"-"$2}' | tr -d '"')
+  PRERELEASE_KUBEVIRT_RELEASE=v$(echo ${KUBEVIRT_TAG} | awk -F '-' '{print $1"-"$2}' | tr -d '"')
+  PRERELEASE_KUBEVIRT_TESTS_URL=https://github.com/kubevirt/kubevirt/releases/download/${PRERELEASE_KUBEVIRT_RELEASE}/tests.test
+  if curl --output /dev/null --silent --head --fail "${PRERELEASE_KUBEVIRT_TESTS_URL}"; then
+    KUBEVIRT_RELEASE="${PRERELEASE_KUBEVIRT_RELEASE}"
   fi
 fi
 
