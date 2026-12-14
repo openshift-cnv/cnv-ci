@@ -34,8 +34,8 @@
     "channel": "candidate"
   },
   "4.13": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1265086",
-    "bundle_version": "v4.13.15.rhel9-93",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1268917",
+    "bundle_version": "v4.13.15.rhel9-95",
     "channel": "candidate"
   },
   "4.14": {
