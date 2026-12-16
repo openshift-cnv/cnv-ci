@@ -89,7 +89,7 @@
     "channel": "candidate"
   },
   "5.0": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1270251",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271037",
     "bundle_version": "v5.0.2.rhel9-8",
     "channel": "candidate"
   },
@@ -102,5 +102,10 @@
     "index_image": "brew.registry.redhat.io/rh-osbs/iib:1270462",
     "bundle_version": "v5.1.0.rhel9-72",
     "channel": "candidate"
+  },
+  "5.99": {
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271068",
+    "bundle_version": "v5.99.0.rhel10-3",
+    "channel": "dev-preview"
   }
 }
