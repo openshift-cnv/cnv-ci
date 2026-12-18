@@ -1,7 +1,7 @@
 {
   "4.99": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271278",
-    "bundle_version": "v4.99.0.rhel9-3075",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272356",
+    "bundle_version": "v4.99.0.rhel9-3076",
     "channel": "dev-preview"
   },
   "4.6": {
@@ -34,18 +34,18 @@
     "channel": "candidate"
   },
   "4.13": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271715",
-    "bundle_version": "v4.13.15.rhel9-100",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272570",
+    "bundle_version": "v4.13.15.rhel9-101",
     "channel": "candidate"
   },
   "4.14": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271466",
-    "bundle_version": "v4.14.41.rhel9-3",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272790",
+    "bundle_version": "v4.14.41.rhel9-4",
     "channel": "candidate"
   },
   "4.15": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271444",
-    "bundle_version": "v4.15.18.rhel9-122",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272598",
+    "bundle_version": "v4.15.18.rhel9-123",
     "channel": "candidate"
   },
   "4.16": {
@@ -54,8 +54,8 @@
     "channel": "candidate"
   },
   "4.17": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271417",
-    "bundle_version": "v4.17.59.rhel9-41",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272803",
+    "bundle_version": "v4.17.60.rhel9-1",
     "channel": "candidate"
   },
   "4.18": {
@@ -64,23 +64,23 @@
     "channel": "candidate"
   },
   "4.19": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1270274",
-    "bundle_version": "v4.19.49.rhel9-9",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272843",
+    "bundle_version": "v4.19.50.rhel9-1",
     "channel": "candidate"
   },
   "4.20": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1270265",
-    "bundle_version": "v4.20.44.rhel9-9",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272444",
+    "bundle_version": "v4.20.44.rhel9-11",
     "channel": "candidate"
   },
   "4.21": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271401",
-    "bundle_version": "v4.21.30.rhel9-16",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272449",
+    "bundle_version": "v4.21.30.rhel9-17",
     "channel": "candidate"
   },
   "4.22": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1270276",
-    "bundle_version": "v4.22.19.rhel9-14",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272450",
+    "bundle_version": "v4.22.19.rhel9-16",
     "channel": "candidate"
   },
   "4.23": {
@@ -89,8 +89,8 @@
     "channel": "candidate"
   },
   "5.0": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271037",
-    "bundle_version": "v5.0.2.rhel9-8",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272518",
+    "bundle_version": "v5.0.3.rhel9-2",
     "channel": "candidate"
   },
   "5.2": {
