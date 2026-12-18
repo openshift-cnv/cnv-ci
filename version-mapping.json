@@ -29,8 +29,8 @@
     "bundle_version": "v4.11.9-170"
   },
   "4.12": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1270226",
-    "bundle_version": "v4.12.41-7",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1273939",
+    "bundle_version": "v4.12.41-10",
     "channel": "candidate"
   },
   "4.13": {
@@ -54,13 +54,13 @@
     "channel": "candidate"
   },
   "4.17": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272803",
-    "bundle_version": "v4.17.60.rhel9-1",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1273907",
+    "bundle_version": "v4.17.60.rhel9-2",
     "channel": "candidate"
   },
   "4.18": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1270275",
-    "bundle_version": "v4.18.61.rhel9-2",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1273820",
+    "bundle_version": "v4.18.62.rhel9-2",
     "channel": "candidate"
   },
   "4.19": {
@@ -69,18 +69,18 @@
     "channel": "candidate"
   },
   "4.20": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272444",
-    "bundle_version": "v4.20.44.rhel9-11",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1273819",
+    "bundle_version": "v4.20.44.rhel9-12",
     "channel": "candidate"
   },
   "4.21": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272449",
-    "bundle_version": "v4.21.30.rhel9-17",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1273807",
+    "bundle_version": "v4.21.30.rhel9-18",
     "channel": "candidate"
   },
   "4.22": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272450",
-    "bundle_version": "v4.22.19.rhel9-16",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1273821",
+    "bundle_version": "v4.22.19.rhel9-17",
     "channel": "candidate"
   },
   "4.23": {
@@ -89,8 +89,8 @@
     "channel": "candidate"
   },
   "5.0": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272518",
-    "bundle_version": "v5.0.3.rhel9-2",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1273808",
+    "bundle_version": "v5.0.3.rhel9-3",
     "channel": "candidate"
   },
   "5.2": {
