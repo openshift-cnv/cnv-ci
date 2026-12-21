@@ -1,7 +1,7 @@
 {
   "4.99": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272356",
-    "bundle_version": "v4.99.0.rhel9-3076",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1276470",
+    "bundle_version": "v4.99.0.rhel9-3079",
     "channel": "dev-preview"
   },
   "4.6": {
@@ -34,8 +34,8 @@
     "channel": "candidate"
   },
   "4.13": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272570",
-    "bundle_version": "v4.13.15.rhel9-101",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1276678",
+    "bundle_version": "v4.13.16.rhel9-2",
     "channel": "candidate"
   },
   "4.14": {
@@ -44,8 +44,8 @@
     "channel": "candidate"
   },
   "4.15": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272598",
-    "bundle_version": "v4.15.18.rhel9-123",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1276342",
+    "bundle_version": "v4.15.19.rhel9-3",
     "channel": "candidate"
   },
   "4.16": {
@@ -54,8 +54,8 @@
     "channel": "candidate"
   },
   "4.17": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1273907",
-    "bundle_version": "v4.17.60.rhel9-2",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1276335",
+    "bundle_version": "v4.17.60.rhel9-3",
     "channel": "candidate"
   },
   "4.18": {
@@ -64,8 +64,8 @@
     "channel": "candidate"
   },
   "4.19": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1272843",
-    "bundle_version": "v4.19.50.rhel9-1",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1276311",
+    "bundle_version": "v4.19.50.rhel9-3",
     "channel": "candidate"
   },
   "4.20": {
@@ -99,12 +99,12 @@
     "channel": "candidate"
   },
   "5.1": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1270462",
-    "bundle_version": "v5.1.0.rhel9-72",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1276722",
+    "bundle_version": "v5.1.0.rhel9-79",
     "channel": "candidate"
   },
   "5.99": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1271068",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1276471",
     "bundle_version": "v5.99.0.rhel10-3",
     "channel": "dev-preview"
   }
