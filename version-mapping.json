@@ -1,7 +1,7 @@
 {
   "4.99": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1277066",
-    "bundle_version": "v4.99.0.rhel9-3080",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1278494",
+    "bundle_version": "v4.99.0.rhel9-3081",
     "channel": "dev-preview"
   },
   "4.6": {
@@ -104,7 +104,7 @@
     "channel": "candidate"
   },
   "5.99": {
-    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1276471",
+    "index_image": "brew.registry.redhat.io/rh-osbs/iib:1278492",
     "bundle_version": "v5.99.0.rhel10-3",
     "channel": "dev-preview"
   }
